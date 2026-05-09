@@ -13,7 +13,7 @@ Currently working on AI-powered projects focused on real-world user experience �
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Harshal24-01&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Harshal24-01&limit=5&theme=dark&combine_all_yearly_contributions=true)
